@@ -25,11 +25,11 @@ Weitere Projekte und Lerninhalte werden ergänzt, sobald sie vorzeigbar sind.
 ## Technologien und Themen
 
 ![Python](https://img.shields.io/badge/Python-learning-3776AB?logo=python&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-learning-512BD4?logo=dotnet&logoColor=white)
+![CSharp](https://img.shields.io/static/v1?label=CSharp&message=learning&color=512BD4&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-learning-4479A1?logo=mysql&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-basics-E34F26?logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-version%20control-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-projects-181717?logo=github&logoColor=white)
+![Git](https://img.shields.io/static/v1?label=Git&message=version%20control&color=F05032&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/static/v1?label=GitHub&message=projects&color=181717&logo=github&logoColor=white)
 
 ## Mein Ziel
 
