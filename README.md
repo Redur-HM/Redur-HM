@@ -17,6 +17,7 @@ Ich baue meine Kenntnisse in der Softwareentwicklung Schritt für Schritt aus. A
 | Repository | Inhalt |
 | --- | --- |
 | [Python-Uebungen](https://github.com/Redur-HM/Python-Uebungen) | Python-Aufgaben und eigene Lösungen aus meiner Umschulung |
+| [CSharp-Exercises](https://github.com/Redur-HM/CSharp-Exercises) | C#-Übungen und kleine Projekte mit .NET |
 | [SQL_Exercises](https://github.com/Redur-HM/SQL_Exercises) | SQL-Übungen, Abfragen und eigene Lösungen |
 
 Weitere Projekte und Lerninhalte werden ergänzt, sobald sie vorzeigbar sind.
